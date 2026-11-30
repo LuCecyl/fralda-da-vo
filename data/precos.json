@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T04:33-03:00",
+ "atualizado": "2026-11-30T05:31-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
@@ -44,20 +44,6 @@
    "baixou": 0,
    "id": "Buscapé:1573522450",
    "porFralda": 2.5
-  },
-  {
-   "loja": "Pague Menos",
-   "nome": "Roupa Íntima Bigfral Moviment Feminina G/XG 7 Unidades",
-   "unidades": 7,
-   "feminina": true,
-   "preco": 19.9,
-   "precoAntigo": 35.99,
-   "link": "https://www.paguemenos.com.br/roupa-intima-feminina-bigfral-moviment-g-xg-7un/p",
-   "cashback": 0,
-   "baixou": 0,
-   "via": "Pague Menos",
-   "id": "Pague Menos:119661",
-   "porFralda": 2.84
   },
   {
    "loja": "Magalu",
@@ -231,6 +217,20 @@
    "via": "São João",
    "id": "São João:18642",
    "porFralda": 5.0
+  },
+  {
+   "loja": "Pague Menos",
+   "nome": "Roupa Íntima Bigfral Moviment Feminina G/XG 7 Unidades",
+   "unidades": 7,
+   "feminina": true,
+   "preco": 35.99,
+   "precoAntigo": 35.99,
+   "link": "https://www.paguemenos.com.br/roupa-intima-feminina-bigfral-moviment-g-xg-7un/p",
+   "cashback": 0,
+   "baixou": 0,
+   "via": "Pague Menos",
+   "id": "Pague Menos:119661",
+   "porFralda": 5.14
   }
  ],
  "cupons": {
@@ -841,15 +841,15 @@
     "semCodigo": false
    },
    {
-    "titulo": "Pós-Black Friday com cupom de R$10",
-    "desc": "R$10 OFF extra acima de R$219.",
-    "codigo": "BLACK10",
+    "titulo": "Desconto imperdível de R$50 em suas compras",
+    "desc": "Válido nas compras acima de R$500.",
+    "codigo": "BF50",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/panvel",
     "tipo": "serve",
-    "minimo": 219.0,
-    "valor": 10.0,
+    "minimo": 500.0,
+    "valor": 0,
     "pct": 0,
     "teto": 0,
     "ate": false,
