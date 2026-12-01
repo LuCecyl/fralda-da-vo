@@ -1,37 +1,11 @@
 {
- "atualizado": "2026-11-30T05:31-03:00",
+ "atualizado": "2026-12-01T13:11-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
   "São João"
  ],
  "ofertas": [
-  {
-   "loja": "Amazon",
-   "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades | Liberdade de movimento com proteção",
-   "unidades": 16,
-   "feminina": false,
-   "preco": 38.8,
-   "link": "https://www.buscape.com.br/lead?oid=656467915",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:656467915",
-   "porFralda": 2.42
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment Descartável Unissex Tamanho G/XG 32 Unid",
-   "unidades": 32,
-   "feminina": false,
-   "preco": 79.89,
-   "link": "https://www.buscape.com.br/lead?oid=1399588807",
-   "via": "Buscapé",
-   "cashback": 1.0,
-   "baixou": 0,
-   "id": "Buscapé:1399588807",
-   "porFralda": 2.5
-  },
   {
    "loja": "Americanas",
    "nome": "Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 8un",
@@ -70,6 +44,19 @@
    "baixou": 0,
    "id": "Buscapé:1506300716",
    "porFralda": 3.07
+  },
+  {
+   "loja": "Amazon",
+   "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades | Liberdade de movimento com proteção",
+   "unidades": 16,
+   "feminina": false,
+   "preco": 49.99,
+   "link": "https://www.buscape.com.br/lead?oid=656467915",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:656467915",
+   "porFralda": 3.12
   },
   {
    "loja": "Magalu",
@@ -137,6 +124,19 @@
    "porFralda": 3.56
   },
   {
+   "loja": "Magalu",
+   "nome": "Roupa Íntima Bigfral Moviment Descartável Unissex Tamanho G/XG 32 Unid",
+   "unidades": 32,
+   "feminina": false,
+   "preco": 117.99,
+   "link": "https://www.buscape.com.br/lead?oid=1399588807",
+   "via": "Buscapé",
+   "cashback": 1.0,
+   "baixou": 0,
+   "id": "Buscapé:1399588807",
+   "porFralda": 3.69
+  },
+  {
    "loja": "Pague Menos",
    "nome": "Roupa Íntima Descartável Bigfral Moviment Incontinência Urinária Moderada a Intensa G/XG 32 Unidades",
    "unidades": 32,
@@ -192,6 +192,20 @@
    "porFralda": 3.97
   },
   {
+   "loja": "São João",
+   "nome": "Roupa Íntima para Incontinência Bigfral Moviment G/XG 7 Unidades",
+   "unidades": 7,
+   "feminina": false,
+   "preco": 27.99,
+   "precoAntigo": 34.99,
+   "link": "https://www.saojoaofarmacias.com.br/roupa-intima-para-incontinencia-bigfral-moviment-gxg-7-unidades-10026134-1/p",
+   "cashback": 0,
+   "baixou": 0,
+   "via": "São João",
+   "id": "São João:18642",
+   "porFralda": 4.0
+  },
+  {
    "loja": "Magalu",
    "nome": "Roupa Íntima Moviment Bigfral Unissex Tam G/XG 07 unidades",
    "unidades": 7,
@@ -203,20 +217,6 @@
    "baixou": 0,
    "id": "Buscapé:1385139742",
    "porFralda": 4.45
-  },
-  {
-   "loja": "São João",
-   "nome": "Roupa Íntima para Incontinência Bigfral Moviment G/XG 7 Unidades",
-   "unidades": 7,
-   "feminina": false,
-   "preco": 34.99,
-   "precoAntigo": 34.99,
-   "link": "https://www.saojoaofarmacias.com.br/roupa-intima-para-incontinencia-bigfral-moviment-gxg-7-unidades-10026134-1/p",
-   "cashback": 0,
-   "baixou": 0,
-   "via": "São João",
-   "id": "São João:18642",
-   "porFralda": 5.0
   },
   {
    "loja": "Pague Menos",
@@ -340,76 +340,8 @@
   ],
   "Mercado Livre": [
    {
-    "titulo": "Utilize cupom Mercado Livre e tenha R$300 OFF",
-    "desc": "Em compras acima de R$1.999, com desconto máximo limitado a R$300.",
-    "codigo": "MELINABLACK",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "serve",
-    "minimo": 1999.0,
-    "valor": 300.0,
-    "pct": 0,
-    "teto": 300.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Sua chance de conseguir R$300 OFF usando cupom Mercado Livre",
-    "desc": "Em compras acima de R$1.999, com desconto máximo limitado a R$300.",
-    "codigo": "MEUDESCONTOBLACK",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "serve",
-    "minimo": 1999.0,
-    "valor": 300.0,
-    "pct": 0,
-    "teto": 300.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Promo Mercado Livre garante R$250 de desconto com cupom",
-    "desc": "Em compras acima de R$1.499, com desconto máximo limitado a R$250.",
-    "codigo": "OFERTABLACK",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "serve",
-    "minimo": 1499.0,
-    "valor": 250.0,
-    "pct": 0,
-    "teto": 250.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Compre com código promocional Mercado Livre e garanta R$250 OFF",
-    "desc": "Em compras acima de R$1.499, com desconto máximo limitado a R$250.",
-    "codigo": "SUPEROFF",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "serve",
-    "minimo": 1499.0,
-    "valor": 250.0,
-    "pct": 0,
-    "teto": 250.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
     "titulo": "35% OFF em seus pedidos com código Mercado Livre",
-    "desc": "Em compras acima de R$1, com desconto máximo limitado a R$500.",
+    "desc": "Em compras acima de R$1, com desconto limitado a R$500.",
     "codigo": "MELIVIP35",
     "validade": "",
     "fonte": "Cuponomia",
@@ -426,7 +358,7 @@
    },
    {
     "titulo": "Aproveite suas compras com 35% OFF",
-    "desc": "Em compras acima de R$1, com desconto máximo limitado a R$500.",
+    "desc": "Em compras acima de R$1, com desconto limitado a R$500.",
     "codigo": "MELIOFF35",
     "validade": "",
     "fonte": "Cuponomia",
@@ -436,6 +368,74 @@
     "valor": 0,
     "pct": 35,
     "teto": 500.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Cupom Mercado Livre: 25% OFF acima de R$ 1 (até R$ 500) em Casa, Saúde e mais",
+    "desc": "Cupom válido a partir do momento de sua divulgação até às 23h59 do dia 17/12/26 ou até atingir o limite de 1.000 cupons. Desconto de até 25% em compra a partir de R$1, excluído o valor do frete, com d",
+    "codigo": "POUPAAGORA25",
+    "validade": "2026-12-17",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/mercado-livre/",
+    "tipo": "serve",
+    "minimo": 1.0,
+    "valor": 0,
+    "pct": 25,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Desconto imperdível de 30% utilizando cupom Mercado Livre",
+    "desc": "30% OFF em itens selecionados, em compras a partir de R$1, com desconto máximo de R$500.",
+    "codigo": "CHEGUEIML30",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "talvez",
+    "minimo": 1.0,
+    "valor": 0,
+    "pct": 30,
+    "teto": 500.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Cupom Mercado Livre oferece 30% OFF em itens selecionados",
+    "desc": "Desconto de 30% em produtos selecionados, limitado a R$500.",
+    "codigo": "AMOMELI30",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "talvez",
+    "minimo": 0,
+    "valor": 0,
+    "pct": 30,
+    "teto": 500.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Cupom Mercado Livre oferece 30% OFF",
+    "desc": "Desconto de 30% em produtos selecionados.",
+    "codigo": "CORREPROMELI30",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "talvez",
+    "minimo": 0,
+    "valor": 0,
+    "pct": 30,
+    "teto": 0,
     "ate": false,
     "faixas": [],
     "primeira": false,
@@ -599,23 +599,6 @@
     "semCodigo": false
    },
    {
-    "titulo": "Aproveite desconto imperdível de R$250 OFF",
-    "desc": "Válido apenas nas compras acima de R$2.500.",
-    "codigo": "MAGALU250",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
-    "tipo": "serve",
-    "minimo": 2500.0,
-    "valor": 250.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
     "titulo": "Aproveite R$200 OFF em suas compras",
     "desc": "Válido apenas nas compras acima de R$2.000.",
     "codigo": "MAGALU200",
@@ -641,6 +624,23 @@
     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
     "tipo": "serve",
     "minimo": 2000.0,
+    "valor": 200.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Magazine Luiza: cupom de R$ 200 OFF acima de R$ 2200",
+    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras em compras acima de R$ 2200.",
+    "codigo": "INFLU200BLACK",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+    "tipo": "serve",
+    "minimo": 2200.0,
     "valor": 200.0,
     "pct": 0,
     "teto": 0,
@@ -1059,36 +1059,6 @@
     "semCodigo": false
    },
    {
-    "titulo": "Descontos progressivos: Até R$80 OFF na Pague Menos",
-    "desc": "Desconto de R$40 em compras a partir de R$220. | Desconto de R$60 em compras a partir de R$350. | Desconto de R$80 em compras a partir de R$500. 1 utilização por CPF. Válido para os produtos vendidos e entregues por Pague Menos; Não disponível para itens das lojas parceiras (marketplace); Não acumulativo com outras promoções, descontos e cupons.",
-    "codigo": "CONSUMIDOR26",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/pague-menos",
-    "tipo": "serve",
-    "minimo": 220.0,
-    "valor": 80.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [
-     [
-      220.0,
-      40.0
-     ],
-     [
-      350.0,
-      60.0
-     ],
-     [
-      500.0,
-      80.0
-     ]
-    ],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
     "titulo": "45 anos de Pague Menos: Até R$70 OFF com cupom progressivo",
     "desc": "Desconto de R$30,00 em compras a partir de R$200,00. Desconto de R$50,00 em compras a partir de R$300,00. Desconto de R$70,00 em compras a partir de R$450,00.",
     "codigo": "45ANOS",
@@ -1119,47 +1089,90 @@
     "semCodigo": false
    },
    {
-    "titulo": "Sua saúde em dia: Até R$70 OFF em produtos na Pague Menos",
-    "desc": "Aproveite R$30 OFF em compras acima de R$200, R$50 OFF em compras acima de R$300 e R$70 OFF em compras acima de R$450. Válido para todos os produtos vendidos e entregues por Pague Menos, limitado a um único uso por CPF. Não acumulativo com outras promoções, descontos e cupons.",
-    "codigo": "LIVESAUDE",
+    "titulo": "Aproveite para fazer suas compras com até R$60 OFF",
+    "desc": "Nas compras a partir de R$150, obtenha R$30 0FF; a partir de R$220, garanta R$45 OFF; a partir de R$350, adquira R$60 OFF. Limite de 1 uso por CPF. Válido para os produtos vendidos e entregues por Pague Menos. Não disponível para itens das lojas parceiras (marketplace). Não se aplica a produtos GLP-1 e a produtos AME",
+    "codigo": "LIVEBF26",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/pague-menos",
     "tipo": "serve",
-    "minimo": 200.0,
-    "valor": 70.0,
+    "minimo": 150.0,
+    "valor": 60.0,
     "pct": 0,
     "teto": 0,
-    "ate": true,
-    "faixas": [],
+    "ate": false,
+    "faixas": [
+     [
+      150.0,
+      30.0
+     ],
+     [
+      220.0,
+      45.0
+     ],
+     [
+      350.0,
+      60.0
+     ]
+    ],
     "primeira": false,
     "semCodigo": false
    },
    {
-    "titulo": "Pague Menos tem até R$70 de desconto",
-    "desc": "Desconto de R$30,00 em compras a partir de R$200,00 | Desconto de R$50,00 em compras a partir de R$300,00 | Desconto de R$70,00 em compras a partir de R$450,00. Válido para os produtos vendidos e entregues por Pague Menos; Não disponível para itens das lojas parceiras (marketplace); Não acumulativo com outras promoções, descontos e cupons.",
-    "codigo": "LIVE3DO3",
+    "titulo": "Black Friday Pague Menos com cupom de até R$60 OFF",
+    "desc": "Desconto de R$30 em compras a partir de R$260 | Desconto de R$40 em compras a partir de R$310 | Desconto de R$60 em compras a partir de R$500.",
+    "codigo": "BF26",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/pague-menos",
+    "tipo": "serve",
+    "minimo": 260.0,
+    "valor": 60.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [
+     [
+      260.0,
+      30.0
+     ],
+     [
+      310.0,
+      40.0
+     ],
+     [
+      500.0,
+      60.0
+     ]
+    ],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Live Pague Menos: Ofertas com até R$50 OFF",
+    "desc": "Desconto de R$20 em compras a partir de R$200 | Desconto de R$35 em compras a partir de R$350 | Desconto de R$50 em compras a partir de R$500. Válido para os produtos vendidos e entregues por Pague Menos. Não acumulativo com outras promoções, descontos e cupons.",
+    "codigo": "BLACKPM26",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/pague-menos",
     "tipo": "serve",
     "minimo": 200.0,
-    "valor": 70.0,
+    "valor": 50.0,
     "pct": 0,
     "teto": 0,
     "ate": false,
     "faixas": [
      [
       200.0,
-      30.0
+      20.0
      ],
      [
-      300.0,
+      350.0,
+      35.0
+     ],
+     [
+      500.0,
       50.0
-     ],
-     [
-      450.0,
-      70.0
      ]
     ],
     "primeira": false,
