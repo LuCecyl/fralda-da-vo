@@ -1,10 +1,9 @@
 {
- "atualizado": "2026-12-03T22:08-03:00",
+ "atualizado": "2026-12-05T04:53-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
-  "São João",
-  "Zoom"
+  "São João"
  ],
  "ofertas": [
   {
@@ -136,19 +135,6 @@
    "baixou": 0,
    "id": "Buscapé:1506300716",
    "porFralda": 3.57
-  },
-  {
-   "loja": "Amazon",
-   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
-   "unidades": 7,
-   "feminina": false,
-   "preco": 25.99,
-   "link": "https://www.zoom.com.br/lead?oid=663626924",
-   "via": "Zoom",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Zoom:663626924",
-   "porFralda": 3.71
   },
   {
    "loja": "Pague Menos",
@@ -388,6 +374,40 @@
     "semCodigo": false
    },
    {
+    "titulo": "Mercado Livre oferece 35% de desconto com cupom",
+    "desc": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+    "codigo": "SUPERPROMO35",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "talvez",
+    "minimo": 1.0,
+    "valor": 0,
+    "pct": 35,
+    "teto": 500.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Economize 35% no Mercado Livre aplicando cupom",
+    "desc": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+    "codigo": "OFERTAS35",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "talvez",
+    "minimo": 1.0,
+    "valor": 0,
+    "pct": 35,
+    "teto": 500.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
     "desc": "Cupom válido a partir do momento de sua divulgação até às 23h59 do dia 23/12/26 ou até atingir o limite de 1.000 cupons. Desconto de até 35% em compra a partir de R$1, excluído o valor do frete, com d",
     "codigo": "OFERTAJA35",
@@ -405,43 +425,9 @@
     "semCodigo": false
    },
    {
-    "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
-    "desc": "Cupom válido a partir do momento de sua divulgação até às 23h59 do dia 23/12/26 ou até atingir o limite de 1.000 cupons. Desconto de até 35% em compra a partir de R$1, excluído o valor do frete, com d",
-    "codigo": "OFERTAS35",
-    "validade": "2026-12-23",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/mercado-livre/",
-    "tipo": "talvez",
-    "minimo": 1.0,
-    "valor": 0,
-    "pct": 35,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Cupom Mercado Livre: 35% OFF em produtos selecionados",
-    "desc": "Cupom válido a partir do momento de sua divulgação até às 23h59 do dia 23/12/26 ou até atingir o limite de 1.000 cupons. Desconto de até 35% em compra a partir de R$1, excluído o valor do frete, com d",
-    "codigo": "SUPERPROMO35",
-    "validade": "2026-12-23",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/mercado-livre/",
-    "tipo": "talvez",
-    "minimo": 1.0,
-    "valor": 0,
-    "pct": 35,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Aproveite 30% OFF com código Mercado Livre",
+    "titulo": "Aproveite 30% OFF no Mercado Livre com cupom",
     "desc": "30% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
-    "codigo": "OFFPRAVC30",
+    "codigo": "PEGUEISEU30",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
