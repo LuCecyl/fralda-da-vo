@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T04:40-03:00",
+ "atualizado": "2026-12-07T05:22-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
@@ -135,6 +135,19 @@
    "baixou": 0,
    "id": "Buscapé:1506300716",
    "porFralda": 3.57
+  },
+  {
+   "loja": "Amazon",
+   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
+   "unidades": 7,
+   "feminina": false,
+   "preco": 25.99,
+   "link": "https://www.buscape.com.br/lead?oid=663626924",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:663626924",
+   "porFralda": 3.71
   },
   {
    "loja": "Pague Menos",
@@ -374,7 +387,7 @@
     "semCodigo": false
    },
    {
-    "titulo": "35% OFF em produtos selecionados com cupom Mercado Livre",
+    "titulo": "Cupom Mercado Livre: 35% OFF acima de R$ 1 (até R$ 500) em Selecionados",
     "desc": "Cupom válido a partir do momento de sua divulgação até às 23h59 do dia 23/12/26 ou até atingir o limite de 1.000 cupons. Desconto de até 35% em compra a partir de R$1, excluído o valor do frete, com d",
     "codigo": "OFERTAJA35",
     "validade": "2026-12-23",
