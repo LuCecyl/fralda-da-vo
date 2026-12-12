@@ -1,11 +1,24 @@
 {
- "atualizado": "2026-12-11T12:14-03:00",
+ "atualizado": "2026-12-12T11:51-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
   "São João"
  ],
  "ofertas": [
+  {
+   "loja": "Magalu",
+   "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 16 Unidades, 16 unidades, 1",
+   "unidades": 16,
+   "feminina": false,
+   "preco": 43.19,
+   "link": "https://www.buscape.com.br/lead?oid=1392189836",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1392189836",
+   "porFralda": 2.7
+  },
   {
    "loja": "Amazon",
    "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades | Liberdade de movimento com proteção",
@@ -44,19 +57,6 @@
    "baixou": 0,
    "id": "Buscapé:1573522450",
    "porFralda": 2.75
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 16 Unidades, 16 unidades, 1",
-   "unidades": 16,
-   "feminina": false,
-   "preco": 47.99,
-   "link": "https://www.buscape.com.br/lead?oid=1392189836",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1392189836",
-   "porFralda": 3.0
   },
   {
    "loja": "Magalu",
@@ -111,19 +111,6 @@
    "porFralda": 3.37
   },
   {
-   "loja": "Americanas",
-   "nome": "Roupa Íntima Descartável Hipoalergênica Bigfral Moviment 8un G/XG",
-   "unidades": 8,
-   "feminina": false,
-   "preco": 26.99,
-   "link": "https://www.buscape.com.br/lead?oid=1471515357",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1471515357",
-   "porFralda": 3.37
-  },
-  {
    "loja": "Magalu",
    "nome": "Roupa Íntima Moviment Bigfral Unissex Tam G/XG 16 unidades",
    "unidades": 16,
@@ -162,6 +149,19 @@
    "via": "Pague Menos",
    "id": "Pague Menos:120372",
    "porFralda": 3.72
+  },
+  {
+   "loja": "Americanas",
+   "nome": "Roupa Íntima Descartável Hipoalergênica Bigfral Moviment 7un G/XG",
+   "unidades": 7,
+   "feminina": false,
+   "preco": 26.99,
+   "link": "https://www.buscape.com.br/lead?oid=1471515357",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1471515357",
+   "porFralda": 3.86
   },
   {
    "loja": "Pague Menos",
@@ -370,6 +370,40 @@
     "semCodigo": false
    },
    {
+    "titulo": "15% a menos usando cupom promocional Mercado Livre",
+    "desc": "15% OFF em compras acima de R$149 em todo o site, limitado a R$150.",
+    "codigo": "SEMPREOFF",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "serve",
+    "minimo": 149.0,
+    "valor": 0,
+    "pct": 15,
+    "teto": 150.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Aproveite para ganhar 10% OFF",
+    "desc": "10% OFF em compras acima de R$199 em todo o site, limitado a R$200.",
+    "codigo": "OFFAQUIHOJE",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "serve",
+    "minimo": 199.0,
+    "valor": 0,
+    "pct": 10,
+    "teto": 200.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "Os melhores itens do site com 10% OFF aplicando cupom Mercado Livre",
     "desc": "10% OFF em compras acima de R$199, limitado a R$100.",
     "codigo": "APROVEITAHJ",
@@ -407,40 +441,6 @@
     "titulo": "Confira desconto imperdível de 35% com voucher Mercado Livre",
     "desc": "35% OFF em produtos selecionados, limitado a R$500.",
     "codigo": "MELIGARANTE35",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "talvez",
-    "minimo": 0,
-    "valor": 0,
-    "pct": 35,
-    "teto": 500.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Promo Mercado Livre com 35% de desconto utilizando cupom",
-    "desc": "35% OFF em produtos selecionados, limitado a R$500.",
-    "codigo": "VALEAGORA35",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "talvez",
-    "minimo": 0,
-    "valor": 0,
-    "pct": 35,
-    "teto": 500.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 35% OFF",
-    "desc": "35% OFF em produtos selecionados, limitado a R$500.",
-    "codigo": "POUPAAGORA35",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
