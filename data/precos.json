@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T08:46-03:00",
+ "atualizado": "2026-12-17T02:57-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
@@ -21,6 +21,19 @@
   },
   {
    "loja": "Magalu",
+   "nome": "Kit 2 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
+   "unidades": 32,
+   "feminina": false,
+   "preco": 86.98,
+   "link": "https://www.buscape.com.br/lead?oid=1423207882",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1423207882",
+   "porFralda": 2.72
+  },
+  {
+   "loja": "Magalu",
    "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
    "unidades": 16,
    "feminina": false,
@@ -30,6 +43,19 @@
    "cashback": 0,
    "baixou": 0,
    "id": "Buscapé:1381609666",
+   "porFralda": 2.72
+  },
+  {
+   "loja": "Magalu",
+   "nome": "Kit 4 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
+   "unidades": 64,
+   "feminina": false,
+   "preco": 173.96,
+   "link": "https://www.buscape.com.br/lead?oid=1399793252",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1399793252",
    "porFralda": 2.72
   },
   {
@@ -57,32 +83,6 @@
    "baixou": 0,
    "id": "Buscapé:1392189836",
    "porFralda": 2.76
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Kit 2 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
-   "unidades": 32,
-   "feminina": false,
-   "preco": 99.98,
-   "link": "https://www.buscape.com.br/lead?oid=1423207882",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1423207882",
-   "porFralda": 3.12
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Kit 4 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
-   "unidades": 64,
-   "feminina": false,
-   "preco": 199.96,
-   "link": "https://www.buscape.com.br/lead?oid=1399793252",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1399793252",
-   "porFralda": 3.12
   },
   {
    "loja": "Magalu",
@@ -370,23 +370,6 @@
     "semCodigo": false
    },
    {
-    "titulo": "Cupom Mercado Livre: R$40 OFF em produtos acima de R$399",
-    "desc": "Aplique o código promocional Mercado Livre no carrinho de compras para participar (compra mínima R$399).",
-    "codigo": "MELIRO",
-    "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/mercado-livre/",
-    "tipo": "talvez",
-    "minimo": 399.0,
-    "valor": 40.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
     "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
     "desc": "35% OFF em produtos selecionados, limitado a R$500.",
     "codigo": "MAISOFERTAS35",
@@ -453,6 +436,23 @@
     "faixas": [],
     "primeira": false,
     "semCodigo": false
+   },
+   {
+    "titulo": "Mercado Livre oferece 35% de desconto com cupom",
+    "desc": "35% OFF em compras a partir de R$1 em produtos selecionados, limitado a R$500.",
+    "codigo": "SUPERPROMO35",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
+    "tipo": "talvez",
+    "minimo": 1.0,
+    "valor": 0,
+    "pct": 35,
+    "teto": 500.0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
    }
   ],
   "Shopee": [
@@ -483,6 +483,23 @@
     "tipo": "serve",
     "minimo": 729.0,
     "valor": 100.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": true,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": true
+   },
+   {
+    "titulo": "Resgate R$90 de desconto com cupom Shopee",
+    "desc": "Válido para todas as lojas, em compras acima de R$899. Acesse o link e clique em \"Eu quero\" para resgatar o cupom.",
+    "codigo": "Cupom no Link",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/shopee",
+    "tipo": "serve",
+    "minimo": 899.0,
+    "valor": 90.0,
     "pct": 0,
     "teto": 0,
     "ate": true,
@@ -540,23 +557,6 @@
     "faixas": [],
     "primeira": false,
     "semCodigo": true
-   },
-   {
-    "titulo": "Ganhe R$40 OFF em suas compras com cupom Shopee",
-    "desc": "R$40 OFF em compras acima de R$199.",
-    "codigo": "40OFFD4SH0",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/shopee",
-    "tipo": "serve",
-    "minimo": 199.0,
-    "valor": 40.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
    }
   ],
   "Magalu": [
@@ -665,23 +665,6 @@
   ],
   "Americanas": [
    {
-    "titulo": "Garanta R$ 250 OFF em todo o site com cupom Americanas",
-    "desc": "Use o cupom e garanta até R$ 250 de desconto em compras acima de R$ 3.000.",
-    "codigo": "PROMOBIT",
-    "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/americanas/",
-    "tipo": "serve",
-    "minimo": 3000.0,
-    "valor": 250.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": true,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
     "titulo": "R$40 OFF em seus pedidos aplicando código promocional Americanas",
     "desc": "Válido para pedidos acima de R$200. Confira o regulamento da promoção no site.",
     "codigo": "OBA40",
@@ -764,6 +747,23 @@
     "ate": false,
     "faixas": [],
     "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Americanas concede desconto de R$15 em suas compras com cupom",
+    "desc": "R$15 de desconto em pedidos acima de R$100, para primeira compra e para clientes sem compras a mais de 12 meses. Exclusivo para o app da loja.",
+    "codigo": "APP15",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/americanas",
+    "tipo": "serve",
+    "minimo": 100.0,
+    "valor": 15.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": true,
     "semCodigo": false
    }
   ],
@@ -980,6 +980,23 @@
     "semCodigo": false
    },
    {
+    "titulo": "Até R$24 OFF com cupom Farmácias São João",
+    "desc": "R$16 OFF em compras acima de R$189,90, R$20 OFF acima de R$239,90 e R$24 OFF acima de R$289,90.",
+    "codigo": "VEMPRASJ",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/farmacias-sao-joao",
+    "tipo": "serve",
+    "minimo": 189.9,
+    "valor": 24.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": true,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "Economize até R$24 com cupom Farmácias São João",
     "desc": "Garanta R$12 OFF nas compras acima de R$169,90; R$18 OFF nas compras acima de R$209,90; R$24 OFF nas compras acima de R$249,90.",
     "codigo": "ESQUENTASJ",
@@ -1004,32 +1021,6 @@
      [
       249.9,
       24.0
-     ]
-    ],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "R$20 de desconto em suas compras com cupom Farmácias São João",
-    "desc": "Itens de higiene com até R$20 OFF. R$12 OFF em compras acima de R$79,90 | R$20 OFF em compras acima de R$129,90.",
-    "codigo": "HIGIENE",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/farmacias-sao-joao",
-    "tipo": "serve",
-    "minimo": 79.9,
-    "valor": 20.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [
-     [
-      79.9,
-      12.0
-     ],
-     [
-      129.9,
-      20.0
      ]
     ],
     "primeira": false,
