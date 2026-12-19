@@ -1,11 +1,24 @@
 {
- "atualizado": "2026-12-18T02:29-03:00",
+ "atualizado": "2026-12-19T02:18-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
   "São João"
  ],
  "ofertas": [
+  {
+   "loja": "Americanas",
+   "nome": "Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 8un",
+   "unidades": 8,
+   "feminina": true,
+   "preco": 20.99,
+   "link": "https://www.buscape.com.br/lead?oid=1573522450",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1573522450",
+   "porFralda": 2.62
+  },
   {
    "loja": "Amazon",
    "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades | Liberdade de movimento com proteção",
@@ -59,19 +72,6 @@
    "porFralda": 2.72
   },
   {
-   "loja": "Americanas",
-   "nome": "Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 8un",
-   "unidades": 8,
-   "feminina": true,
-   "preco": 21.99,
-   "link": "https://www.buscape.com.br/lead?oid=1573522450",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1573522450",
-   "porFralda": 2.75
-  },
-  {
    "loja": "Magalu",
    "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 16 Unidades, 16 unidades, 1",
    "unidades": 16,
@@ -83,6 +83,19 @@
    "baixou": 0,
    "id": "Buscapé:1392189836",
    "porFralda": 2.76
+  },
+  {
+   "loja": "Magalu",
+   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
+   "unidades": 7,
+   "feminina": false,
+   "preco": 21.24,
+   "link": "https://www.buscape.com.br/lead?oid=1506300716",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1506300716",
+   "porFralda": 3.03
   },
   {
    "loja": "Magalu",
@@ -136,19 +149,6 @@
    "baixou": 0,
    "id": "Buscapé:1383041769",
    "porFralda": 3.56
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
-   "unidades": 7,
-   "feminina": false,
-   "preco": 24.99,
-   "link": "https://www.buscape.com.br/lead?oid=1506300716",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1506300716",
-   "porFralda": 3.57
   },
   {
    "loja": "Americanas",
@@ -370,6 +370,23 @@
     "semCodigo": false
    },
    {
+    "titulo": "Cupom Mercado Livre: R$40 OFF em produtos acima de R$399",
+    "desc": "Aplique o código promocional Mercado Livre no carrinho de compras para participar (compra mínima R$399).",
+    "codigo": "MELIRO",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/mercado-livre/",
+    "tipo": "talvez",
+    "minimo": 399.0,
+    "valor": 40.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "Cupom Mercado Livre oferece 35% OFF em suas compras",
     "desc": "35% OFF em produtos selecionados, limitado a R$500.",
     "codigo": "MAISOFERTAS35",
@@ -424,23 +441,6 @@
     "titulo": "Promo Mercado Livre com 35% de desconto utilizando cupom",
     "desc": "35% OFF em produtos selecionados, limitado a R$500.",
     "codigo": "VALEAGORA35",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "talvez",
-    "minimo": 0,
-    "valor": 0,
-    "pct": 35,
-    "teto": 500.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 35% OFF",
-    "desc": "35% OFF em produtos selecionados, limitado a R$500.",
-    "codigo": "POUPAAGORA35",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
@@ -595,6 +595,23 @@
     "semCodigo": false
    },
    {
+    "titulo": "Garanta R$ 300 OFF acima de R$ 3300 com cupom Magazine Luiza",
+    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras para compras acima de R$ 3300.",
+    "codigo": "INFLU300BLACK",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+    "tipo": "serve",
+    "minimo": 3300.0,
+    "valor": 300.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
     "desc": "Válido apenas nas compras acima de R$2.000.",
     "codigo": "MAGALU200",
@@ -612,15 +629,15 @@
     "semCodigo": false
    },
    {
-    "titulo": "Ganhe R$150 OFF com cupom Magalu",
-    "desc": "Válido apenas nas compras acima de R$1.500.",
-    "codigo": "MAGALU150",
+    "titulo": "Cupom Magazine Luiza: R$200 OFF no site acima de R$2.000",
+    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras acima de R$2.000 para participar.",
+    "codigo": "INFLU200",
     "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
     "tipo": "serve",
-    "minimo": 1500.0,
-    "valor": 150.0,
+    "minimo": 2000.0,
+    "valor": 200.0,
     "pct": 0,
     "teto": 0,
     "ate": false,
@@ -629,32 +646,15 @@
     "semCodigo": false
    },
    {
-    "titulo": "Código Magalu concede R$100 OFF",
-    "desc": "Válido apenas nas compras acima de R$1.000.",
-    "codigo": "MAGALU100",
+    "titulo": "Magazine Luiza: cupom de R$ 200 OFF acima de R$ 2200",
+    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras em compras acima de R$ 2200.",
+    "codigo": "INFLU200BLACK",
     "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
     "tipo": "serve",
-    "minimo": 1000.0,
-    "valor": 100.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Economize R$200 com voucher Magalu",
-    "desc": "Válido apenas nas compras acima de R$2.300.",
-    "codigo": "LU200",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
-    "tipo": "serve",
-    "minimo": 2300.0,
-    "valor": 0,
+    "minimo": 2200.0,
+    "valor": 200.0,
     "pct": 0,
     "teto": 0,
     "ate": false,
@@ -664,23 +664,6 @@
    }
   ],
   "Americanas": [
-   {
-    "titulo": "Garanta R$ 250 OFF em todo o site com cupom Americanas",
-    "desc": "Use o cupom e garanta até R$ 250 de desconto em compras acima de R$ 3.000.",
-    "codigo": "PROMOBIT",
-    "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/americanas/",
-    "tipo": "serve",
-    "minimo": 3000.0,
-    "valor": 250.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": true,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
    {
     "titulo": "R$40 OFF em seus pedidos aplicando código promocional Americanas",
     "desc": "Válido para pedidos acima de R$200. Confira o regulamento da promoção no site.",
@@ -764,6 +747,23 @@
     "ate": false,
     "faixas": [],
     "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Americanas concede desconto de R$15 em suas compras com cupom",
+    "desc": "R$15 de desconto em pedidos acima de R$100, para primeira compra e para clientes sem compras a mais de 12 meses. Exclusivo para o app da loja.",
+    "codigo": "APP15",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/americanas",
+    "tipo": "serve",
+    "minimo": 100.0,
+    "valor": 15.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": true,
     "semCodigo": false
    }
   ],
