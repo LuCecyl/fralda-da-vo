@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T02:18-03:00",
+ "atualizado": "2026-12-20T02:09-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
@@ -43,19 +43,6 @@
    "cashback": 0,
    "baixou": 0,
    "id": "Buscapé:1423207882",
-   "porFralda": 2.72
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
-   "unidades": 16,
-   "feminina": false,
-   "preco": 43.49,
-   "link": "https://www.buscape.com.br/lead?oid=1381609666",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1381609666",
    "porFralda": 2.72
   },
   {
@@ -149,6 +136,32 @@
    "baixou": 0,
    "id": "Buscapé:1383041769",
    "porFralda": 3.56
+  },
+  {
+   "loja": "Magalu",
+   "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
+   "unidades": 16,
+   "feminina": false,
+   "preco": 56.99,
+   "link": "https://www.buscape.com.br/lead?oid=1381609666",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1381609666",
+   "porFralda": 3.56
+  },
+  {
+   "loja": "Amazon",
+   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
+   "unidades": 7,
+   "feminina": false,
+   "preco": 25.99,
+   "link": "https://www.buscape.com.br/lead?oid=663626924",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:663626924",
+   "porFralda": 3.71
   },
   {
    "loja": "Americanas",
@@ -665,6 +678,23 @@
   ],
   "Americanas": [
    {
+    "titulo": "Garanta R$ 250 OFF em todo o site com cupom Americanas",
+    "desc": "Use o cupom e garanta até R$ 250 de desconto em compras acima de R$ 3.000.",
+    "codigo": "PROMOBIT",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/americanas/",
+    "tipo": "serve",
+    "minimo": 3000.0,
+    "valor": 250.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": true,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "R$40 OFF em seus pedidos aplicando código promocional Americanas",
     "desc": "Válido para pedidos acima de R$200. Confira o regulamento da promoção no site.",
     "codigo": "OBA40",
@@ -747,23 +777,6 @@
     "ate": false,
     "faixas": [],
     "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Americanas concede desconto de R$15 em suas compras com cupom",
-    "desc": "R$15 de desconto em pedidos acima de R$100, para primeira compra e para clientes sem compras a mais de 12 meses. Exclusivo para o app da loja.",
-    "codigo": "APP15",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/americanas",
-    "tipo": "serve",
-    "minimo": 100.0,
-    "valor": 15.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": true,
     "semCodigo": false
    }
   ],
