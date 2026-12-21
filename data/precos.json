@@ -1,9 +1,10 @@
 {
- "atualizado": "2026-12-20T02:09-03:00",
+ "atualizado": "2026-12-21T02:46-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
-  "São João"
+  "São João",
+  "Zoom"
  ],
  "ofertas": [
   {
@@ -156,11 +157,11 @@
    "unidades": 7,
    "feminina": false,
    "preco": 25.99,
-   "link": "https://www.buscape.com.br/lead?oid=663626924",
-   "via": "Buscapé",
+   "link": "https://www.zoom.com.br/lead?oid=663626924",
+   "via": "Zoom",
    "cashback": 0,
    "baixou": 0,
-   "id": "Buscapé:663626924",
+   "id": "Zoom:663626924",
    "porFralda": 3.71
   },
   {
@@ -470,6 +471,23 @@
   ],
   "Shopee": [
    {
+    "titulo": "Use o cupom Shopee e ganhe R$100 OFF em todo o site",
+    "desc": "Use o cupom e garanta até R$100 de desconto em compras acima de R$729.",
+    "codigo": "Resgate no link",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/shopee/",
+    "tipo": "serve",
+    "minimo": 729.0,
+    "valor": 100.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": true,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": true
+   },
+   {
     "titulo": "Resgate R$90 de desconto com cupom Shopee",
     "desc": "Válido para todas as lojas, em compras acima de R$899. Acesse o link e clique em \"Eu quero\" para resgatar o cupom.",
     "codigo": "Cupom no Link",
@@ -521,6 +539,23 @@
     "semCodigo": true
    },
    {
+    "titulo": "R$50 OFF em todo o site com cupom #Shopee",
+    "desc": "Use o cupom e garanta até R$50 de desconto em compras acima de R$389.",
+    "codigo": "Resgate no link",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/shopee/",
+    "tipo": "serve",
+    "minimo": 389.0,
+    "valor": 50.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": true,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": true
+   },
+   {
     "titulo": "Ganhe R$40 OFF em suas compras com cupom Shopee",
     "desc": "R$40 OFF em compras acima de R$199.",
     "codigo": "40OFFD4SH0",
@@ -536,40 +571,6 @@
     "faixas": [],
     "primeira": false,
     "semCodigo": false
-   },
-   {
-    "titulo": "R$35 OFF com cupom Shopee",
-    "desc": "R$35 OFF em compras acima de R$175.",
-    "codigo": "99N4SH0",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/shopee",
-    "tipo": "serve",
-    "minimo": 175.0,
-    "valor": 35.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Cupom Shopee libera R$30 OFF",
-    "desc": "Válido em compras acima de R$299. Acesse o link e clique em \"Eu quero\" para resgatar o cupom.",
-    "codigo": "Cupom no Link",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/shopee",
-    "tipo": "serve",
-    "minimo": 299.0,
-    "valor": 30.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": true
    }
   ],
   "Magalu": [
