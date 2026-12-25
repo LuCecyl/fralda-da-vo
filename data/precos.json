@@ -1,10 +1,9 @@
 {
- "atualizado": "2026-12-24T03:13-03:00",
+ "atualizado": "2026-12-25T03:10-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
-  "São João",
-  "Zoom"
+  "São João"
  ],
  "ofertas": [
   {
@@ -157,11 +156,11 @@
    "unidades": 7,
    "feminina": false,
    "preco": 25.99,
-   "link": "https://www.zoom.com.br/lead?oid=663626924",
-   "via": "Zoom",
+   "link": "https://www.buscape.com.br/lead?oid=663626924",
+   "via": "Buscapé",
    "cashback": 0,
    "baixou": 0,
-   "id": "Zoom:663626924",
+   "id": "Buscapé:663626924",
    "porFralda": 3.71
   },
   {
@@ -679,6 +678,23 @@
   ],
   "Americanas": [
    {
+    "titulo": "Garanta R$ 250 OFF em todo o site com cupom Americanas",
+    "desc": "Use o cupom e garanta até R$ 250 de desconto em compras acima de R$ 3.000.",
+    "codigo": "PROMOBIT",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/americanas/",
+    "tipo": "serve",
+    "minimo": 3000.0,
+    "valor": 250.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": true,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "R$40 OFF em seus pedidos aplicando código promocional Americanas",
     "desc": "Válido para pedidos acima de R$200. Confira o regulamento da promoção no site.",
     "codigo": "OBA40",
@@ -761,23 +777,6 @@
     "ate": false,
     "faixas": [],
     "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "Americanas concede desconto de R$15 em suas compras com cupom",
-    "desc": "R$15 de desconto em pedidos acima de R$100, para primeira compra e para clientes sem compras a mais de 12 meses. Exclusivo para o app da loja.",
-    "codigo": "APP15",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/americanas",
-    "tipo": "serve",
-    "minimo": 100.0,
-    "valor": 15.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": true,
     "semCodigo": false
    }
   ],
