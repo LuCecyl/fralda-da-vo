@@ -1,9 +1,10 @@
 {
- "atualizado": "2026-12-25T03:10-03:00",
+ "atualizado": "2026-12-26T02:59-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
-  "São João"
+  "São João",
+  "Zoom"
  ],
  "ofertas": [
   {
@@ -31,45 +32,6 @@
    "baixou": 0,
    "id": "Buscapé:656467915",
    "porFralda": 2.72
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Kit 2 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
-   "unidades": 32,
-   "feminina": false,
-   "preco": 86.98,
-   "link": "https://www.buscape.com.br/lead?oid=1423207882",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1423207882",
-   "porFralda": 2.72
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Kit 4 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
-   "unidades": 64,
-   "feminina": false,
-   "preco": 173.96,
-   "link": "https://www.buscape.com.br/lead?oid=1399793252",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1399793252",
-   "porFralda": 2.72
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
-   "unidades": 7,
-   "feminina": false,
-   "preco": 21.24,
-   "link": "https://www.buscape.com.br/lead?oid=1506300716",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1506300716",
-   "porFralda": 3.03
   },
   {
    "loja": "Magalu",
@@ -139,6 +101,19 @@
   },
   {
    "loja": "Magalu",
+   "nome": "Kit 2 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
+   "unidades": 32,
+   "feminina": false,
+   "preco": 113.98,
+   "link": "https://www.buscape.com.br/lead?oid=1423207882",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1423207882",
+   "porFralda": 3.56
+  },
+  {
+   "loja": "Magalu",
    "nome": "Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
    "unidades": 16,
    "feminina": false,
@@ -149,6 +124,32 @@
    "baixou": 0,
    "id": "Buscapé:1381609666",
    "porFralda": 3.56
+  },
+  {
+   "loja": "Magalu",
+   "nome": "Kit 4 Roupa Íntima Bigfral Moviment G/XG 16 Unidades",
+   "unidades": 64,
+   "feminina": false,
+   "preco": 227.96,
+   "link": "https://www.buscape.com.br/lead?oid=1399793252",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1399793252",
+   "porFralda": 3.56
+  },
+  {
+   "loja": "Magalu",
+   "nome": "Roupa Íntima Bigfral Moviment G/XG 7 Unidades",
+   "unidades": 7,
+   "feminina": false,
+   "preco": 24.99,
+   "link": "https://www.zoom.com.br/lead?oid=1506300716",
+   "via": "Zoom",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Zoom:1506300716",
+   "porFralda": 3.57
   },
   {
    "loja": "Amazon",
@@ -608,23 +609,6 @@
     "semCodigo": false
    },
    {
-    "titulo": "Garanta R$ 300 OFF acima de R$ 3300 com cupom Magazine Luiza",
-    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras para compras acima de R$ 3300.",
-    "codigo": "INFLU300BLACK",
-    "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
-    "tipo": "serve",
-    "minimo": 3300.0,
-    "valor": 300.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
     "titulo": "Cupom Magalu oferece R$200 OFF em suas compras",
     "desc": "Válido apenas nas compras acima de R$2.000.",
     "codigo": "MAGALU200",
@@ -642,15 +626,15 @@
     "semCodigo": false
    },
    {
-    "titulo": "Cupom Magazine Luiza: R$200 OFF no site acima de R$2.000",
-    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras acima de R$2.000 para participar.",
-    "codigo": "INFLU200",
+    "titulo": "Ganhe R$150 OFF com cupom Magalu",
+    "desc": "Válido apenas nas compras acima de R$1.500.",
+    "codigo": "MAGALU150",
     "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
     "tipo": "serve",
-    "minimo": 2000.0,
-    "valor": 200.0,
+    "minimo": 1500.0,
+    "valor": 150.0,
     "pct": 0,
     "teto": 0,
     "ate": false,
@@ -659,15 +643,32 @@
     "semCodigo": false
    },
    {
-    "titulo": "Magazine Luiza: cupom de R$ 200 OFF acima de R$ 2200",
-    "desc": "Aplique o código promocional Magazine Luiza no carrinho de compras em compras acima de R$ 2200.",
-    "codigo": "INFLU200BLACK",
+    "titulo": "Código Magalu concede R$100 OFF",
+    "desc": "Válido apenas nas compras acima de R$1.000.",
+    "codigo": "MAGALU100",
     "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
     "tipo": "serve",
-    "minimo": 2200.0,
-    "valor": 200.0,
+    "minimo": 1000.0,
+    "valor": 100.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Economize R$200 com voucher Magalu",
+    "desc": "Válido apenas nas compras acima de R$2.300.",
+    "codigo": "LU200",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/magazine-luiza",
+    "tipo": "serve",
+    "minimo": 2300.0,
+    "valor": 0,
     "pct": 0,
     "teto": 0,
     "ate": false,
@@ -677,23 +678,6 @@
    }
   ],
   "Americanas": [
-   {
-    "titulo": "Garanta R$ 250 OFF em todo o site com cupom Americanas",
-    "desc": "Use o cupom e garanta até R$ 250 de desconto em compras acima de R$ 3.000.",
-    "codigo": "PROMOBIT",
-    "validade": "",
-    "fonte": "Promobit",
-    "link": "https://www.promobit.com.br/cupons/loja/americanas/",
-    "tipo": "serve",
-    "minimo": 3000.0,
-    "valor": 250.0,
-    "pct": 0,
-    "teto": 0,
-    "ate": true,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
    {
     "titulo": "R$40 OFF em seus pedidos aplicando código promocional Americanas",
     "desc": "Válido para pedidos acima de R$200. Confira o regulamento da promoção no site.",
@@ -777,6 +761,23 @@
     "ate": false,
     "faixas": [],
     "primeira": false,
+    "semCodigo": false
+   },
+   {
+    "titulo": "Americanas concede desconto de R$15 em suas compras com cupom",
+    "desc": "R$15 de desconto em pedidos acima de R$100, para primeira compra e para clientes sem compras a mais de 12 meses. Exclusivo para o app da loja.",
+    "codigo": "APP15",
+    "validade": "",
+    "fonte": "Cuponomia",
+    "link": "https://www.cuponomia.com.br/desconto/americanas",
+    "tipo": "serve",
+    "minimo": 100.0,
+    "valor": 15.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": true,
     "semCodigo": false
    }
   ],
