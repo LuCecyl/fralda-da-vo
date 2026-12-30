@@ -1,11 +1,25 @@
 {
- "atualizado": "2026-12-29T04:15-03:00",
+ "atualizado": "2026-12-30T03:37-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
-  "São João"
+  "São João",
+  "Zoom"
  ],
  "ofertas": [
+  {
+   "loja": "Magalu",
+   "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 32 Unidades",
+   "unidades": 32,
+   "feminina": false,
+   "preco": 79.99,
+   "link": "https://www.buscape.com.br/lead?oid=1579537463",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:1579537463",
+   "porFralda": 2.5
+  },
   {
    "loja": "Americanas",
    "nome": "Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 8un",
@@ -34,16 +48,29 @@
   },
   {
    "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 32 Unidades",
-   "unidades": 32,
+   "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 16 Unidades, 16 unidades, 1",
+   "unidades": 16,
    "feminina": false,
-   "preco": 99.99,
-   "link": "https://www.buscape.com.br/lead?oid=1579537463",
+   "preco": 45.9,
+   "link": "https://www.buscape.com.br/lead?oid=1392189836",
    "via": "Buscapé",
    "cashback": 0,
    "baixou": 0,
-   "id": "Buscapé:1579537463",
-   "porFralda": 3.12
+   "id": "Buscapé:1392189836",
+   "porFralda": 2.87
+  },
+  {
+   "loja": "Amazon",
+   "nome": "Roupa Íntima Bigfral Moviment Feminina G/XG 7 Unidades | Cuidado pessoal diário, versão falcon",
+   "unidades": 7,
+   "feminina": true,
+   "preco": 21.99,
+   "link": "https://www.buscape.com.br/lead?oid=400114445",
+   "via": "Buscapé",
+   "cashback": 0,
+   "baixou": 0,
+   "id": "Buscapé:400114445",
+   "porFralda": 3.14
   },
   {
    "loja": "Magalu",
@@ -57,19 +84,6 @@
    "baixou": 0,
    "id": "Buscapé:1399588807",
    "porFralda": 3.28
-  },
-  {
-   "loja": "Magalu",
-   "nome": "Roupa Íntima Bigfral Moviment Unissex G/XG 16 Unidades, 16 unidades, 1",
-   "unidades": 16,
-   "feminina": false,
-   "preco": 54.9,
-   "link": "https://www.buscape.com.br/lead?oid=1392189836",
-   "via": "Buscapé",
-   "cashback": 0,
-   "baixou": 0,
-   "id": "Buscapé:1392189836",
-   "porFralda": 3.43
   },
   {
    "loja": "Pague Menos",
@@ -143,11 +157,11 @@
    "unidades": 7,
    "feminina": false,
    "preco": 24.99,
-   "link": "https://www.buscape.com.br/lead?oid=1506300716",
-   "via": "Buscapé",
+   "link": "https://www.zoom.com.br/lead?oid=1506300716",
+   "via": "Zoom",
    "cashback": 0,
    "baixou": 0,
-   "id": "Buscapé:1506300716",
+   "id": "Zoom:1506300716",
    "porFralda": 3.57
   },
   {
@@ -353,6 +367,23 @@
   ],
   "Mercado Livre": [
    {
+    "titulo": "Mercado Livre: cupom de R$ 100 OFF no site todo acima de R$ 799",
+    "desc": "Use o cupom no carrinho e ganhe R$ 100 OFF no site todo para compras acima de R$ 799.",
+    "codigo": "MELIMAIS",
+    "validade": "",
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/cupons/loja/mercado-livre/",
+    "tipo": "serve",
+    "minimo": 799.0,
+    "valor": 100.0,
+    "pct": 0,
+    "teto": 0,
+    "ate": false,
+    "faixas": [],
+    "primeira": false,
+    "semCodigo": false
+   },
+   {
     "titulo": "30% OFF com o cupom Mercado Livre",
     "desc": "Válido em produtos selecionados. Limite de R$500 de desconto.",
     "codigo": "PRECOESPECIAL30",
@@ -424,23 +455,6 @@
     "titulo": "Promo Mercado Livre com 35% OFF aplicando cupom",
     "desc": "35% OFF em produtos selecionados, limitado a R$500.",
     "codigo": "LEVEAGORA35",
-    "validade": "",
-    "fonte": "Cuponomia",
-    "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
-    "tipo": "talvez",
-    "minimo": 0,
-    "valor": 0,
-    "pct": 35,
-    "teto": 500.0,
-    "ate": false,
-    "faixas": [],
-    "primeira": false,
-    "semCodigo": false
-   },
-   {
-    "titulo": "O momento chegou: Aplique cupom Mercado Livre e ganhe 35% OFF",
-    "desc": "35% OFF em produtos selecionados, limitado a R$500.",
-    "codigo": "POUPAAGORA35",
     "validade": "",
     "fonte": "Cuponomia",
     "link": "https://www.cuponomia.com.br/desconto/mercado-livre",
