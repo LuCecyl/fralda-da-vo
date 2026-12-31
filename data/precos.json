@@ -1,10 +1,9 @@
 {
- "atualizado": "2026-12-30T03:37-03:00",
+ "atualizado": "2026-12-31T03:31-03:00",
  "fontes": [
   "Buscapé",
   "Pague Menos",
-  "São João",
-  "Zoom"
+  "São João"
  ],
  "ofertas": [
   {
@@ -157,11 +156,11 @@
    "unidades": 7,
    "feminina": false,
    "preco": 24.99,
-   "link": "https://www.zoom.com.br/lead?oid=1506300716",
-   "via": "Zoom",
+   "link": "https://www.buscape.com.br/lead?oid=1506300716",
+   "via": "Buscapé",
    "cashback": 0,
    "baixou": 0,
-   "id": "Zoom:1506300716",
+   "id": "Buscapé:1506300716",
    "porFralda": 3.57
   },
   {
@@ -179,7 +178,7 @@
   },
   {
    "loja": "Pague Menos",
-   "nome": "Roupa Íntima Descartável Feminina Bigfral Moviment G/Xg 16 Unidades",
+   "nome": "Roupa Íntima Descartável Feminina Bigfral Moviment G/XG 16 Unidades",
    "unidades": 16,
    "feminina": true,
    "preco": 61.99,
