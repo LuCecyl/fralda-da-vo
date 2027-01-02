@@ -559,5 +559,16 @@
    "São João": 5.0
   },
   "melhor": 2.5
+ },
+ {
+  "data": "2027-01-02",
+  "lojas": {
+   "Magalu": 2.5,
+   "Americanas": 2.62,
+   "Amazon": 2.72,
+   "Pague Menos": 3.44,
+   "São João": 5.0
+  },
+  "melhor": 2.5
  }
 ]
